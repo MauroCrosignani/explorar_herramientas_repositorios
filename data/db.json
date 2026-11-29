@@ -15295,9 +15295,106 @@
       "score": 12.0,
       "read": false,
       "id": "item_1795837005"
+    },
+    {
+      "title": "rOpenSci News Digest, November 2026",
+      "url": "https://www.r-bloggers.com/2026/11/ropensci-news-digest-november-2026/",
+      "summary": "Dear rOpenSci friends, it’s time for our monthly news roundup! You can read this post on our blog. Now let’s dive into the activity at and around rOpenSci!\nrOpenSci HQ\nNew release: rOpenSci Champio...",
+      "source": "R-bloggers",
+      "category": "R Packages & Tools",
+      "date_added": "2026-11-29",
+      "tags": [
+        "general"
+      ],
+      "score": 1,
+      "read": false,
+      "id": "item_1795920152"
+    },
+    {
+      "title": "Survivor Stats DB: the companion site to {survivoR}",
+      "url": "https://www.r-bloggers.com/2026/11/survivor-stats-db-the-companion-site-to-survivor/",
+      "summary": "The {survivoR} package has been the go-to home for Survivor data in R. It has 5 versions, 76 seasons, 1,198 […]\nThe post Survivor Stats DB: the companion site to {survivoR} appeared first on Dan Oe...",
+      "source": "R-bloggers",
+      "category": "R Packages & Tools",
+      "date_added": "2026-11-29",
+      "tags": [
+        "general"
+      ],
+      "score": 1,
+      "read": false,
+      "id": "item_1795920153"
+    },
+    {
+      "title": "Rashwewel13/SP500-Macroeconomic-analysis (0 stars)",
+      "url": "https://github.com/Rashwewel13/SP500-Macroeconomic-analysis",
+      "summary": "Statistical modeling of the S&P 500 using U.S. macroeconomic indicators in R, featuring multiple linear regression, variable selection and model diagnostics.",
+      "source": "GitHub Search",
+      "category": "Data Science & Reporting",
+      "date_added": "2026-11-29",
+      "tags": [
+        "general"
+      ],
+      "score": 9,
+      "read": false,
+      "id": "item_1795920154"
+    },
+    {
+      "title": "BenYahMin/regression-modelling (0 stars)",
+      "url": "https://github.com/BenYahMin/regression-modelling",
+      "summary": "An asignment to create a regression model",
+      "source": "GitHub Search",
+      "category": "Data Science & Reporting",
+      "date_added": "2026-11-29",
+      "tags": [
+        "general"
+      ],
+      "score": 7,
+      "read": false,
+      "id": "item_1795920155"
+    },
+    {
+      "title": "ntu0831/RAG-MCP-Server (71 stars)",
+      "url": "https://github.com/ntu0831/RAG-MCP-Server",
+      "summary": "一个可插拔、可观测的模块化 RAG（检索增强生成）服务框架",
+      "source": "GitHub Search",
+      "category": "AI & Agentic Developer Tools",
+      "date_added": "2026-11-29",
+      "tags": [
+        "mcp"
+      ],
+      "score": 16.5,
+      "read": false,
+      "id": "item_1795920156"
+    },
+    {
+      "title": "eng-linglili/creo-mcp-installer (2 stars)",
+      "url": "https://github.com/eng-linglili/creo-mcp-installer",
+      "summary": "One-command installer for a Creo Parametric MCP (Model Context Protocol) server — let AI drive Creo 9/10/12/13 modeling via Toolkit.",
+      "source": "GitHub Search",
+      "category": "AI & Agentic Developer Tools",
+      "date_added": "2026-11-29",
+      "tags": [
+        "mcp",
+        "ai"
+      ],
+      "score": 12.0,
+      "read": false,
+      "id": "item_1795920157"
     }
   ],
   "reports": [
+    {
+      "date": "2026-11-29",
+      "editorial_summary": "Briefing compiled on November 29, 2026. Today's selection highlights new R packages and features like rOpenSci News Digest, November 2026, Survivor Stats DB: the companion site to {survivoR} and explores cutting-edge AI integrations including ntu0831/RAG-MCP-Server (71 stars), eng-linglili/creo-mcp-installer (2 stars).",
+      "items": [
+        "item_1795920152",
+        "item_1795920153",
+        "item_1795920154",
+        "item_1795920155",
+        "item_1795920156",
+        "item_1795920157"
+      ]
+    },
     {
       "date": "2026-11-28",
       "editorial_summary": "Briefing compiled on November 28, 2026. Today's selection highlights new R packages and features like Customising gratia plots with ggplot2 themes, mvgam 2.0 on CRAN: State-Space models built on brms and explores cutting-edge AI integrations including local-ai-mobile/android-mcp-tools (1 stars), ccarter01011/traxagent-claude-plugin (172 stars).",

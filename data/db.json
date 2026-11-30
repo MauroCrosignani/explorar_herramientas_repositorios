@@ -15380,9 +15380,107 @@
       "score": 12.0,
       "read": false,
       "id": "item_1795920157"
+    },
+    {
+      "title": "bioconductor-source/selexprepR (0 stars)",
+      "url": "https://github.com/bioconductor-source/selexprepR",
+      "summary": "No description provided.",
+      "source": "GitHub Search",
+      "category": "R Packages & Tools",
+      "date_added": "2026-11-30",
+      "tags": [
+        "general"
+      ],
+      "score": 5,
+      "read": false,
+      "id": "item_1796007592"
+    },
+    {
+      "title": "October 2026 Top 40 New CRAN Packages",
+      "url": "https://www.r-bloggers.com/2026/11/october-2026-top-40-new-cran-packages/",
+      "summary": "Agriculture\nfieldopt v0.1.0: Facilitates the design of agricultural and other area-frame and dual-frame (area plus list) sample surveys that go to the field, with the real cost of field work includ...",
+      "source": "R-bloggers",
+      "category": "R Packages & Tools",
+      "date_added": "2026-11-30",
+      "tags": [
+        "cran"
+      ],
+      "score": 4.5,
+      "read": false,
+      "id": "item_1796007593"
+    },
+    {
+      "title": "overfitandchilll/bike-rental-demand-forecasting (0 stars)",
+      "url": "https://github.com/overfitandchilll/bike-rental-demand-forecasting",
+      "summary": "Forecasting daily bike rental demand in R: seasonal naive, Holt-Winters, seasonal ARIMA, regression and random forest compared on a held-out quarter.",
+      "source": "GitHub Search",
+      "category": "Data Science & Reporting",
+      "date_added": "2026-11-30",
+      "tags": [
+        "ai"
+      ],
+      "score": 8.5,
+      "read": false,
+      "id": "item_1796007594"
+    },
+    {
+      "title": "runeBl4z3/seedance-2-5-api-sdk (212 stars)",
+      "url": "https://github.com/runeBl4z3/seedance-2-5-api-sdk",
+      "summary": "Python SDK for Seedance and Flash: text/image-to-video, references, edit, extend, native 4K",
+      "source": "GitHub Search",
+      "category": "Data Science & Reporting",
+      "date_added": "2026-11-30",
+      "tags": [
+        "general"
+      ],
+      "score": 7,
+      "read": false,
+      "id": "item_1796007595"
+    },
+    {
+      "title": "kendallwashington77/MCP-Server-Aster-DEX (46 stars)",
+      "url": "https://github.com/kendallwashington77/MCP-Server-Aster-DEX",
+      "summary": "MCP server for Lighter — a Model Context Protocol server that lets Claude, Cursor and Cline query Lighter (lighter.xyz) volume, points, rank and airdrop eligibility in natural language. Read-only —...",
+      "source": "GitHub Search",
+      "category": "AI & Agentic Developer Tools",
+      "date_added": "2026-11-30",
+      "tags": [
+        "mcp",
+        "ai"
+      ],
+      "score": 17.0,
+      "read": false,
+      "id": "item_1796007596"
+    },
+    {
+      "title": "qduijvh04/MCP-Server-Lighter (29 stars)",
+      "url": "https://github.com/qduijvh04/MCP-Server-Lighter",
+      "summary": "MCP server for Lighter — a Model Context Protocol server that lets Claude, Cursor and Cline query Lighter (lighter.xyz) volume, points, rank and airdrop eligibility in natural language. Read-only —...",
+      "source": "GitHub Search",
+      "category": "AI & Agentic Developer Tools",
+      "date_added": "2026-11-30",
+      "tags": [
+        "mcp",
+        "ai"
+      ],
+      "score": 17.0,
+      "read": false,
+      "id": "item_1796007597"
     }
   ],
   "reports": [
+    {
+      "date": "2026-11-30",
+      "editorial_summary": "Briefing compiled on November 30, 2026. Today's selection highlights new R packages and features like bioconductor-source/selexprepR (0 stars), October 2026 Top 40 New CRAN Packages and explores cutting-edge AI integrations including kendallwashington77/MCP-Server-Aster-DEX (46 stars), qduijvh04/MCP-Server-Lighter (29 stars).",
+      "items": [
+        "item_1796007592",
+        "item_1796007593",
+        "item_1796007594",
+        "item_1796007595",
+        "item_1796007596",
+        "item_1796007597"
+      ]
+    },
     {
       "date": "2026-11-29",
       "editorial_summary": "Briefing compiled on November 29, 2026. Today's selection highlights new R packages and features like rOpenSci News Digest, November 2026, Survivor Stats DB: the companion site to {survivoR} and explores cutting-edge AI integrations including ntu0831/RAG-MCP-Server (71 stars), eng-linglili/creo-mcp-installer (2 stars).",

@@ -15554,9 +15554,110 @@
       "score": 13.5,
       "read": false,
       "id": "item_1796120138"
+    },
+    {
+      "title": "Bioconductor Africa community and the 2026 seminar series",
+      "url": "https://www.r-bloggers.com/2026/12/bioconductor-africa-community-and-the-2026-seminar-series/",
+      "summary": "In April 2026, Bioconductor Africa launched a seminar series, building on the in-person workshops held in 2025 in Nairobi, Kenya, Addis Ababa, Ethiopia, and Abomey-Calavi, Benin.\nDuring the 2025 wo...",
+      "source": "R-bloggers",
+      "category": "R Packages & Tools",
+      "date_added": "2026-12-02",
+      "tags": [
+        "ai"
+      ],
+      "score": 6.5,
+      "read": false,
+      "id": "item_1796231066"
+    },
+    {
+      "title": "Simpler a new minimal GUI for R",
+      "url": "https://www.r-bloggers.com/2026/12/simpler-a-new-minimal-gui-for-r/",
+      "summary": "One student called it 'a big scientific calculator'\n\n\nContinue reading: Simpler a new minimal GUI for R",
+      "source": "R-bloggers",
+      "category": "R Packages & Tools",
+      "date_added": "2026-12-02",
+      "tags": [
+        "general"
+      ],
+      "score": 1,
+      "read": false,
+      "id": "item_1796231067"
+    },
+    {
+      "title": "Azhar36923/Food-Inflation-Forecasting-USA-BD-r. (0 stars)",
+      "url": "https://github.com/Azhar36923/Food-Inflation-Forecasting-USA-BD-r.",
+      "summary": "Comparative time series forecasting of monthly food price inflation in the US and Bangladesh (2001–2025) in R, using Naive, Seasonal Naive, ETS and ARIMA models with a 24-month holdout.",
+      "source": "GitHub Search",
+      "category": "Data Science & Reporting",
+      "date_added": "2026-12-02",
+      "tags": [
+        "ai"
+      ],
+      "score": 6.5,
+      "read": false,
+      "id": "item_1796231068"
+    },
+    {
+      "title": "MarcusVVLopes/timecoda (1 stars)",
+      "url": "https://github.com/MarcusVVLopes/timecoda",
+      "summary": "Compositional Data Analysis for Time-Use Behaviour Research",
+      "source": "GitHub Search",
+      "category": "Data Science & Reporting",
+      "date_added": "2026-12-02",
+      "tags": [
+        "general"
+      ],
+      "score": 2,
+      "read": false,
+      "id": "item_1796231069"
+    },
+    {
+      "title": "poliucode/antigravity-codex-mcp (50 stars)",
+      "url": "https://github.com/poliucode/antigravity-codex-mcp",
+      "summary": "Local OpenAI Codex MCP server & live MCP App monitor for Google Antigravity Orchestrator",
+      "source": "GitHub Search",
+      "category": "AI & Agentic Developer Tools",
+      "date_added": "2026-12-02",
+      "tags": [
+        "mcp",
+        "codex",
+        "antigravity",
+        "ai"
+      ],
+      "score": 23.0,
+      "read": false,
+      "id": "item_1796231070"
+    },
+    {
+      "title": "Lyl101010/antigravity-codex-monitor (58 stars)",
+      "url": "https://github.com/Lyl101010/antigravity-codex-monitor",
+      "summary": "Antigravity 原生右侧栏实时监控面板，支持本机 Codex CLI / DeepSeek Harness (DSH) 双执行器派单（进度条 / 命令 / Diff / Token，零 CDP 侵入）| Native MCP App monitor for Antigravity",
+      "source": "GitHub Search",
+      "category": "AI & Agentic Developer Tools",
+      "date_added": "2026-12-02",
+      "tags": [
+        "mcp",
+        "codex",
+        "antigravity"
+      ],
+      "score": 16.5,
+      "read": false,
+      "id": "item_1796231071"
     }
   ],
   "reports": [
+    {
+      "date": "2026-12-02",
+      "editorial_summary": "Briefing compiled on December 02, 2026. Today's selection highlights new R packages and features like Bioconductor Africa community and the 2026 seminar series, Simpler a new minimal GUI for R and explores cutting-edge AI integrations including poliucode/antigravity-codex-mcp (50 stars), Lyl101010/antigravity-codex-monitor (58 stars).",
+      "items": [
+        "item_1796231066",
+        "item_1796231067",
+        "item_1796231068",
+        "item_1796231069",
+        "item_1796231070",
+        "item_1796231071"
+      ]
+    },
     {
       "date": "2026-12-01",
       "editorial_summary": "Briefing compiled on December 01, 2026. Today's selection highlights new R packages and features like warisfaizi/from-perk-to-norm-replication (0 stars), R Weekly 2026-W49 The NOT_CRAN Line, covr 4.0.0, MCP Servers as Packages and explores cutting-edge AI integrations including ozanazhuang-eng/coregold-usdt-vcc-mcp-cli-developer-toolchain-subscriptions-guide (52 stars), hamzads077-ds/skills-integrate-mcp-with-copilot (1 stars).",

@@ -15643,9 +15643,105 @@
       "score": 16.5,
       "read": false,
       "id": "item_1796231071"
+    },
+    {
+      "title": "Guillemerp/food-microbiome-16s-its (1 stars)",
+      "url": "https://github.com/Guillemerp/food-microbiome-16s-its",
+      "summary": "Dual 16S rRNA & ITS wine fermentation bioprotection microbiome workflow in R (DADA2, vegan, CLR/PERMANOVA, trans-kingdom co-occurrence) + interactive Quarto report on GitHub Pages",
+      "source": "GitHub Search",
+      "category": "R Packages & Tools",
+      "date_added": "2026-12-03",
+      "tags": [
+        "quarto"
+      ],
+      "score": 1.5,
+      "read": false,
+      "id": "item_1796332434"
+    },
+    {
+      "title": "Dice 99%, still a centimetre off: scrotal circumference from 3D images",
+      "url": "https://www.r-bloggers.com/2026/12/dice-99-still-a-centimetre-off-scrotal-circumference-from-3d-images/",
+      "summary": "In 2022 I was one of four authors of a paper on measuring the scrotal circumference of young bulls without touching them (Bremer, Maj, Nordbø and Kommisrud, Smart Agricultural Technology). Scrotal ...",
+      "source": "R-bloggers",
+      "category": "R Packages & Tools",
+      "date_added": "2026-12-03",
+      "tags": [
+        "general"
+      ],
+      "score": 1,
+      "read": false,
+      "id": "item_1796332435"
+    },
+    {
+      "title": "siumahameed/statistics-formulas-cheatsheet (0 stars)",
+      "url": "https://github.com/siumahameed/statistics-formulas-cheatsheet",
+      "summary": "Quick-reference statistical formulas, test selection table, Excel/R snippets, and APA 7th reporting templates.",
+      "source": "GitHub Search",
+      "category": "Data Science & Reporting",
+      "date_added": "2026-12-03",
+      "tags": [
+        "statistics"
+      ],
+      "score": 6.5,
+      "read": false,
+      "id": "item_1796332436"
+    },
+    {
+      "title": "zemlianskii/insurance-cost-drivers (1 stars)",
+      "url": "https://github.com/zemlianskii/insurance-cost-drivers",
+      "summary": "Econometric analysis in R of what drives medical costs, and what an insurer can legally price on (OLS, interactions, logistic regression).",
+      "source": "GitHub Search",
+      "category": "Data Science & Reporting",
+      "date_added": "2026-12-03",
+      "tags": [
+        "general"
+      ],
+      "score": 4,
+      "read": false,
+      "id": "item_1796332437"
+    },
+    {
+      "title": "Hugs-4-Bugs/linkedin-mcp-server (1 stars)",
+      "url": "https://github.com/Hugs-4-Bugs/linkedin-mcp-server",
+      "summary": "A secure, scalable Model Context Protocol (MCP) server for LinkedIn, built with TypeScript and Node.js. Designed for Claude and ChatGPT integration, with official API access, OAuth, publishing, sec...",
+      "source": "GitHub Search",
+      "category": "AI & Agentic Developer Tools",
+      "date_added": "2026-12-03",
+      "tags": [
+        "mcp"
+      ],
+      "score": 17.5,
+      "read": false,
+      "id": "item_1796332438"
+    },
+    {
+      "title": "XTxiaoting14332/gemini-agent-mcp (32 stars)",
+      "url": "https://github.com/XTxiaoting14332/gemini-agent-mcp",
+      "summary": "A remote MCP (Model Context Protocol) agent harness that lets Gemini Web or CLI clients inspect workspaces, read and edit files, track diffs, and execute shell commands on local machines behind NAT...",
+      "source": "GitHub Search",
+      "category": "AI & Agentic Developer Tools",
+      "date_added": "2026-12-03",
+      "tags": [
+        "mcp"
+      ],
+      "score": 15.5,
+      "read": false,
+      "id": "item_1796332439"
     }
   ],
   "reports": [
+    {
+      "date": "2026-12-03",
+      "editorial_summary": "Briefing compiled on December 03, 2026. Today's selection highlights new R packages and features like Guillemerp/food-microbiome-16s-its (1 stars), Dice 99%, still a centimetre off: scrotal circumference from 3D images and explores cutting-edge AI integrations including Hugs-4-Bugs/linkedin-mcp-server (1 stars), XTxiaoting14332/gemini-agent-mcp (32 stars).",
+      "items": [
+        "item_1796332434",
+        "item_1796332435",
+        "item_1796332436",
+        "item_1796332437",
+        "item_1796332438",
+        "item_1796332439"
+      ]
+    },
     {
       "date": "2026-12-02",
       "editorial_summary": "Briefing compiled on December 02, 2026. Today's selection highlights new R packages and features like Bioconductor Africa community and the 2026 seminar series, Simpler a new minimal GUI for R and explores cutting-edge AI integrations including poliucode/antigravity-codex-mcp (50 stars), Lyl101010/antigravity-codex-monitor (58 stars).",

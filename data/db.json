@@ -15814,9 +15814,107 @@
       "score": 13.5,
       "read": false,
       "id": "item_1796381463"
+    },
+    {
+      "title": "Samy023-Data/france-weather-events-shiny (0 stars)",
+      "url": "https://github.com/Samy023-Data/france-weather-events-shiny",
+      "summary": "Application web interactive R Shiny & Leaflet cartographiant 7 916 événements météorologiques extrêmes en France (2016–2022) avec audit de données & CI",
+      "source": "GitHub Search",
+      "category": "R Packages & Tools",
+      "date_added": "2026-12-05",
+      "tags": [
+        "shiny"
+      ],
+      "score": 6.5,
+      "read": false,
+      "id": "item_1796440255"
+    },
+    {
+      "title": "bioconductor-source/hcocena (0 stars)",
+      "url": "https://github.com/bioconductor-source/hcocena",
+      "summary": "No description provided.",
+      "source": "GitHub Search",
+      "category": "R Packages & Tools",
+      "date_added": "2026-12-05",
+      "tags": [
+        "general"
+      ],
+      "score": 5,
+      "read": false,
+      "id": "item_1796440256"
+    },
+    {
+      "title": "emmabranch/bc-sasquatch (0 stars)",
+      "url": "https://github.com/emmabranch/bc-sasquatch",
+      "summary": "Where would Sasquatch live? A species distribution model for British Columbia: MaxEnt with target-group bias correction, black bear niche overlap, and reporting rates, from BFRO reports and GBIF re...",
+      "source": "GitHub Search",
+      "category": "Data Science & Reporting",
+      "date_added": "2026-12-05",
+      "tags": [
+        "general"
+      ],
+      "score": 2,
+      "read": false,
+      "id": "item_1796440257"
+    },
+    {
+      "title": "shakilndc3/R-Learning-Portfolio (0 stars)",
+      "url": "https://github.com/shakilndc3/R-Learning-Portfolio",
+      "summary": "R programming practice and applied data analysis for economics, development research, and statistical learning.",
+      "source": "GitHub Search",
+      "category": "Data Science & Reporting",
+      "date_added": "2026-12-05",
+      "tags": [
+        "general"
+      ],
+      "score": 2,
+      "read": false,
+      "id": "item_1796440258"
+    },
+    {
+      "title": "okimesem1983/blender-ai-mcp-addon (353 stars)",
+      "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+      "summary": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scri...",
+      "source": "GitHub Search",
+      "category": "AI & Agentic Developer Tools",
+      "date_added": "2026-12-05",
+      "tags": [
+        "mcp",
+        "ai"
+      ],
+      "score": 25.0,
+      "read": false,
+      "id": "item_1796440259"
+    },
+    {
+      "title": "Agnckaqhe2005/MCP-Server-Aster-DEX (27 stars)",
+      "url": "https://github.com/Agnckaqhe2005/MCP-Server-Aster-DEX",
+      "summary": "MCP server for Lighter — a Model Context Protocol server that lets Claude, Cursor and Cline query Lighter (lighter.xyz) volume, points, rank and airdrop eligibility in natural language. Read-only —...",
+      "source": "GitHub Search",
+      "category": "AI & Agentic Developer Tools",
+      "date_added": "2026-12-05",
+      "tags": [
+        "mcp",
+        "ai"
+      ],
+      "score": 17.0,
+      "read": false,
+      "id": "item_1796440260"
     }
   ],
   "reports": [
+    {
+      "date": "2026-12-05",
+      "editorial_summary": "Briefing compiled on December 05, 2026. Today's selection highlights new R packages and features like Samy023-Data/france-weather-events-shiny (0 stars), bioconductor-source/hcocena (0 stars) and explores cutting-edge AI integrations including okimesem1983/blender-ai-mcp-addon (353 stars), Agnckaqhe2005/MCP-Server-Aster-DEX (27 stars).",
+      "items": [
+        "item_1796440255",
+        "item_1796440256",
+        "item_1796440257",
+        "item_1796440258",
+        "item_1796440259",
+        "item_1796440260"
+      ]
+    },
     {
       "date": "2026-12-04",
       "editorial_summary": "Briefing compiled on December 04, 2026. Today's selection highlights new R packages and features like Claudy crans mcsm’hood, Threshold Effects in Restaurant Inspections and explores cutting-edge AI integrations including jmmana/WarToolsAI (7 stars), KrrishJatav/skills-integrate-mcp-with-copilot (1 stars).",

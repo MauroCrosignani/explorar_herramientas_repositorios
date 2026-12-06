@@ -15900,9 +15900,110 @@
       "score": 17.0,
       "read": false,
       "id": "item_1796440260"
+    },
+    {
+      "title": "Maximiliano-Leon/fossil-cranial-capacity-ancova (0 stars)",
+      "url": "https://github.com/Maximiliano-Leon/fossil-cranial-capacity-ancova",
+      "summary": "ANCOVA of cranial capacity in 3,000 fossil records, re-analysed at the species level with mixed models after finding pseudo-replication (R).",
+      "source": "GitHub Search",
+      "category": "R Packages & Tools",
+      "date_added": "2026-12-06",
+      "tags": [
+        "cran"
+      ],
+      "score": 6.5,
+      "read": false,
+      "id": "item_1796525412"
+    },
+    {
+      "title": "bioconductor-source/loopQTL (0 stars)",
+      "url": "https://github.com/bioconductor-source/loopQTL",
+      "summary": "No description provided.",
+      "source": "GitHub Search",
+      "category": "R Packages & Tools",
+      "date_added": "2026-12-06",
+      "tags": [
+        "general"
+      ],
+      "score": 5,
+      "read": false,
+      "id": "item_1796525413"
+    },
+    {
+      "title": "A prediction-domain adaptive approach to spatial machine learning model evaluation",
+      "url": "https://www.r-bloggers.com/2026/12/a-prediction-domain-adaptive-approach-to-spatial-machine-learning-model-evaluation/",
+      "summary": "Spatial machine learning is used to predict phenomena at locations where we do not have observations. It uses information about the phenomenon at observed locations (the outcome variable) and relat...",
+      "source": "R-bloggers",
+      "category": "Data Science & Reporting",
+      "date_added": "2026-12-06",
+      "tags": [
+        "ai",
+        "machine learning"
+      ],
+      "score": 6.0,
+      "read": false,
+      "id": "item_1796525414"
+    },
+    {
+      "title": "Pascingo/svb-covar-spillovers (0 stars)",
+      "url": "https://github.com/Pascingo/svb-covar-spillovers",
+      "summary": "CoVaR-based analysis of tail-risk spillovers across U.S. sector ETFs around the 2023 Silicon Valley Bank collapse. GJR-GARCH, quantile regression, rolling ΔCoVaR, HAC and Chow tests in R Markdown.",
+      "source": "GitHub Search",
+      "category": "Data Science & Reporting",
+      "date_added": "2026-12-06",
+      "tags": [
+        "ai"
+      ],
+      "score": 3.5,
+      "read": false,
+      "id": "item_1796525415"
+    },
+    {
+      "title": "JAY201368/codex-castor (72 stars)",
+      "url": "https://github.com/JAY201368/codex-castor",
+      "summary": "Gemini talks human. Codex shuts up and ships. Zero tokens spent waiting. Zero-dep async MCP server, live Monitor app & skill for Antigravity + Codex CLI.",
+      "source": "GitHub Search",
+      "category": "AI & Agentic Developer Tools",
+      "date_added": "2026-12-06",
+      "tags": [
+        "mcp",
+        "codex",
+        "antigravity",
+        "ai"
+      ],
+      "score": 13.0,
+      "read": false,
+      "id": "item_1796525416"
+    },
+    {
+      "title": "FairyBand/Avantage-MCP (1 stars)",
+      "url": "https://github.com/FairyBand/Avantage-MCP",
+      "summary": "Model Context Protocol (MCP) server for Thermo Scientific Avantage XPS/UPS spectral analysis",
+      "source": "GitHub Search",
+      "category": "AI & Agentic Developer Tools",
+      "date_added": "2026-12-06",
+      "tags": [
+        "mcp",
+        "ai"
+      ],
+      "score": 13.0,
+      "read": false,
+      "id": "item_1796525417"
     }
   ],
   "reports": [
+    {
+      "date": "2026-12-06",
+      "editorial_summary": "Briefing compiled on December 06, 2026. Today's selection highlights new R packages and features like Maximiliano-Leon/fossil-cranial-capacity-ancova (0 stars), bioconductor-source/loopQTL (0 stars) and explores cutting-edge AI integrations including JAY201368/codex-castor (72 stars), FairyBand/Avantage-MCP (1 stars).",
+      "items": [
+        "item_1796525412",
+        "item_1796525413",
+        "item_1796525414",
+        "item_1796525415",
+        "item_1796525416",
+        "item_1796525417"
+      ]
+    },
     {
       "date": "2026-12-05",
       "editorial_summary": "Briefing compiled on December 05, 2026. Today's selection highlights new R packages and features like Samy023-Data/france-weather-events-shiny (0 stars), bioconductor-source/hcocena (0 stars) and explores cutting-edge AI integrations including okimesem1983/blender-ai-mcp-addon (353 stars), Agnckaqhe2005/MCP-Server-Aster-DEX (27 stars).",

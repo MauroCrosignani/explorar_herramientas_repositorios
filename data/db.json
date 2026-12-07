@@ -15989,9 +15989,108 @@
       "score": 13.0,
       "read": false,
       "id": "item_1796525417"
+    },
+    {
+      "title": "bioconductor-source/cellpaintr (0 stars)",
+      "url": "https://github.com/bioconductor-source/cellpaintr",
+      "summary": "No description provided.",
+      "source": "GitHub Search",
+      "category": "R Packages & Tools",
+      "date_added": "2026-12-07",
+      "tags": [
+        "ai"
+      ],
+      "score": 4.5,
+      "read": false,
+      "id": "item_1796612142"
+    },
+    {
+      "title": "Advent of 2026, Day 06 – T-SQL Math – Monte Carlo estimation of PI",
+      "url": "https://www.r-bloggers.com/2026/12/advent-of-2026-day-06-t-sql-math-monte-carlo-estimation-of-pi/",
+      "summary": "In this Microsoft MSSQL T-SQL Math series: Dec 01: Fibonacci sequence Dec 02: Factorial numbers Dec 03: Prime numbers Dec 04: Prime factorization Dec 05: Greatest Common Divisor (GCD) and Least Com...",
+      "source": "R-bloggers",
+      "category": "R Packages & Tools",
+      "date_added": "2026-12-07",
+      "tags": [
+        "general"
+      ],
+      "score": 1,
+      "read": false,
+      "id": "item_1796612143"
+    },
+    {
+      "title": "tomasnunes/cbdc-synthetic-control-analysis (1 stars)",
+      "url": "https://github.com/tomasnunes/cbdc-synthetic-control-analysis",
+      "summary": "Did the Bahamas' Sand Dollar CBDC change deposit rates? Synthetic control replication of a 2024 thesis, corrected and updated to 2024",
+      "source": "GitHub Search",
+      "category": "Data Science & Reporting",
+      "date_added": "2026-12-07",
+      "tags": [
+        "general"
+      ],
+      "score": 5,
+      "read": false,
+      "id": "item_1796612144"
+    },
+    {
+      "title": "Dhingraakshat/jackknife-bias-correction (0 stars)",
+      "url": "https://github.com/Dhingraakshat/jackknife-bias-correction",
+      "summary": "Monte Carlo and exact analysis in R: when does an unbiased (jackknife) estimator beat the biased MLE?",
+      "source": "GitHub Search",
+      "category": "Data Science & Reporting",
+      "date_added": "2026-12-07",
+      "tags": [
+        "general"
+      ],
+      "score": 2,
+      "read": false,
+      "id": "item_1796612145"
+    },
+    {
+      "title": "441777523/gemini-local-master-hub (64 stars)",
+      "url": "https://github.com/441777523/gemini-local-master-hub",
+      "summary": "Windows local MCP hub & Antigravity plugin for Gemini Web/Desktop (48 tools) — Gemini 本地 MCP 中控: pluggable dispatch_agent (Claude Code/Codex/Cline/DSH/Gemini CLI/custom, user-selected), run_script,...",
+      "source": "GitHub Search",
+      "category": "AI & Agentic Developer Tools",
+      "date_added": "2026-12-07",
+      "tags": [
+        "mcp",
+        "codex",
+        "antigravity"
+      ],
+      "score": 15.5,
+      "read": false,
+      "id": "item_1796612146"
+    },
+    {
+      "title": "alphadl/mesh-repair-mcp (67 stars)",
+      "url": "https://github.com/alphadl/mesh-repair-mcp",
+      "summary": "Local MCP server for 3D mesh repair. Inspect Blender, STL and OBJ meshes, preview fixes, and undo edits.",
+      "source": "GitHub Search",
+      "category": "AI & Agentic Developer Tools",
+      "date_added": "2026-12-07",
+      "tags": [
+        "mcp",
+        "ai"
+      ],
+      "score": 13.0,
+      "read": false,
+      "id": "item_1796612147"
     }
   ],
   "reports": [
+    {
+      "date": "2026-12-07",
+      "editorial_summary": "Briefing compiled on December 07, 2026. Today's selection highlights new R packages and features like bioconductor-source/cellpaintr (0 stars), Advent of 2026, Day 06 – T-SQL Math – Monte Carlo estimation of PI and explores cutting-edge AI integrations including 441777523/gemini-local-master-hub (64 stars), alphadl/mesh-repair-mcp (67 stars).",
+      "items": [
+        "item_1796612142",
+        "item_1796612143",
+        "item_1796612144",
+        "item_1796612145",
+        "item_1796612146",
+        "item_1796612147"
+      ]
+    },
     {
       "date": "2026-12-06",
       "editorial_summary": "Briefing compiled on December 06, 2026. Today's selection highlights new R packages and features like Maximiliano-Leon/fossil-cranial-capacity-ancova (0 stars), bioconductor-source/loopQTL (0 stars) and explores cutting-edge AI integrations including JAY201368/codex-castor (72 stars), FairyBand/Avantage-MCP (1 stars).",

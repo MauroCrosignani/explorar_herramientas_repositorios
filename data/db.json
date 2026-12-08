@@ -16076,9 +16076,108 @@
       "score": 13.0,
       "read": false,
       "id": "item_1796612147"
+    },
+    {
+      "title": "sfc-gh-trasmith/snowflake-ml-job-r (0 stars)",
+      "url": "https://github.com/sfc-gh-trasmith/snowflake-ml-job-r",
+      "summary": "Train and score R models on Snowflake compute using a custom runtime image.",
+      "source": "GitHub Search",
+      "category": "R Packages & Tools",
+      "date_added": "2026-12-08",
+      "tags": [
+        "sf",
+        "ai"
+      ],
+      "score": 4.0,
+      "read": false,
+      "id": "item_1796714370"
+    },
+    {
+      "title": "Some More Urban Atlas-Style Maps",
+      "url": "https://www.r-bloggers.com/2026/12/some-more-urban-atlas-style-maps/",
+      "summary": "After working up a method to produce maps in the style of Passonneau and Wurman’s Urban Atlas, naturally I wanted to noodle around with that pipeline a bit more. So I spent a couple of hours wastin...",
+      "source": "R-bloggers",
+      "category": "R Packages & Tools",
+      "date_added": "2026-12-08",
+      "tags": [
+        "general"
+      ],
+      "score": 1,
+      "read": false,
+      "id": "item_1796714371"
+    },
+    {
+      "title": "sanjayk305/spotify-shiny-dashboard (0 stars)",
+      "url": "https://github.com/sanjayk305/spotify-shiny-dashboard",
+      "summary": "Interactive R Shiny dashboard: what makes a Spotify song popular? 26k tracks, 7 tabs, regression model and trends over time.",
+      "source": "GitHub Search",
+      "category": "Data Science & Reporting",
+      "date_added": "2026-12-08",
+      "tags": [
+        "shiny",
+        "dashboard"
+      ],
+      "score": 8.0,
+      "read": false,
+      "id": "item_1796714372"
+    },
+    {
+      "title": "MartuGiordanelli/caribbean-hurricane-analysis (0 stars)",
+      "url": "https://github.com/MartuGiordanelli/caribbean-hurricane-analysis",
+      "summary": "Análisis reproducible de trayectorias, intensidad y anomalías de huracanes del Caribe entre 1966 y 2025, con R, Leaflet y tres aplicaciones Shiny.",
+      "source": "GitHub Search",
+      "category": "Data Science & Reporting",
+      "date_added": "2026-12-08",
+      "tags": [
+        "shiny"
+      ],
+      "score": 4.5,
+      "read": false,
+      "id": "item_1796714373"
+    },
+    {
+      "title": "eugene-kyrychenko/awesome-mcp-ukraine (1 stars)",
+      "url": "https://github.com/eugene-kyrychenko/awesome-mcp-ukraine",
+      "summary": "A curated list of Model Context Protocol (MCP) servers for Ukrainian services, data and language",
+      "source": "GitHub Search",
+      "category": "AI & Agentic Developer Tools",
+      "date_added": "2026-12-08",
+      "tags": [
+        "mcp",
+        "ai"
+      ],
+      "score": 15.0,
+      "read": false,
+      "id": "item_1796714374"
+    },
+    {
+      "title": "dongitran/gemini-agent-acp (1 stars)",
+      "url": "https://github.com/dongitran/gemini-agent-acp",
+      "summary": "Agent Client Protocol (ACP) adapter for Google Gemini reasoning and chat models with Model Context Protocol (MCP) tool execution",
+      "source": "GitHub Search",
+      "category": "AI & Agentic Developer Tools",
+      "date_added": "2026-12-08",
+      "tags": [
+        "mcp"
+      ],
+      "score": 12.5,
+      "read": false,
+      "id": "item_1796714375"
     }
   ],
   "reports": [
+    {
+      "date": "2026-12-08",
+      "editorial_summary": "Briefing compiled on December 08, 2026. Today's selection highlights new R packages and features like sfc-gh-trasmith/snowflake-ml-job-r (0 stars), Some More Urban Atlas-Style Maps and explores cutting-edge AI integrations including eugene-kyrychenko/awesome-mcp-ukraine (1 stars), dongitran/gemini-agent-acp (1 stars).",
+      "items": [
+        "item_1796714370",
+        "item_1796714371",
+        "item_1796714372",
+        "item_1796714373",
+        "item_1796714374",
+        "item_1796714375"
+      ]
+    },
     {
       "date": "2026-12-07",
       "editorial_summary": "Briefing compiled on December 07, 2026. Today's selection highlights new R packages and features like bioconductor-source/cellpaintr (0 stars), Advent of 2026, Day 06 – T-SQL Math – Monte Carlo estimation of PI and explores cutting-edge AI integrations including 441777523/gemini-local-master-hub (64 stars), alphadl/mesh-repair-mcp (67 stars).",

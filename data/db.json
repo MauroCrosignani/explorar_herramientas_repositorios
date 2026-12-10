@@ -16252,9 +16252,110 @@
       "score": 16.0,
       "read": false,
       "id": "item_1796796875"
+    },
+    {
+      "title": "heesohee/bioinfo-courses (1 stars)",
+      "url": "https://github.com/heesohee/bioinfo-courses",
+      "summary": "Course hub for beginner-friendly bioinformatics and data analysis: renders lecture notebooks and Quarto pages from course repos into one Quarto website on GitHub Pages.",
+      "source": "GitHub Search",
+      "category": "R Packages & Tools",
+      "date_added": "2026-12-10",
+      "tags": [
+        "quarto"
+      ],
+      "score": 1.5,
+      "read": false,
+      "id": "item_1796896913"
+    },
+    {
+      "title": "Mavscholangki/bike-dispatch-stats (0 stars)",
+      "url": "https://github.com/Mavscholangki/bike-dispatch-stats",
+      "summary": "统计分析与建模期末项目：基于 Capital Bikeshare 小时级数据的共享单车运力配置建模与 R Shiny 原型系统",
+      "source": "GitHub Search",
+      "category": "R Packages & Tools",
+      "date_added": "2026-12-10",
+      "tags": [
+        "shiny"
+      ],
+      "score": 1.5,
+      "read": false,
+      "id": "item_1796896914"
+    },
+    {
+      "title": "MaxListon/spendscope-procurement-analytics (0 stars)",
+      "url": "https://github.com/MaxListon/spendscope-procurement-analytics",
+      "summary": "Public procurement analytics with SQL, Python and R: reproducible supplier validation, uncertainty analysis and an evidence-driven dashboard.",
+      "source": "GitHub Search",
+      "category": "Data Science & Reporting",
+      "date_added": "2026-12-10",
+      "tags": [
+        "ai",
+        "dashboard",
+        "analytics"
+      ],
+      "score": 9.5,
+      "read": false,
+      "id": "item_1796896915"
+    },
+    {
+      "title": "Hamsa-Elasaal/car-price-regression (0 stars)",
+      "url": "https://github.com/Hamsa-Elasaal/car-price-regression",
+      "summary": "Linear regression and correlation analysis of car price against its numerical attributes.",
+      "source": "GitHub Search",
+      "category": "Data Science & Reporting",
+      "date_added": "2026-12-10",
+      "tags": [
+        "ai"
+      ],
+      "score": 8.5,
+      "read": false,
+      "id": "item_1796896916"
+    },
+    {
+      "title": "kaomei/explainer-video (197 stars)",
+      "url": "https://github.com/kaomei/explainer-video",
+      "summary": "Turn one prompt into 1080p 3D launch videos & faceless YouTube explainers at $0 API cost — 100 pure-code styles (Three.js, WebGL, Canvas) for Claude Code, Codex, Antigravity & Cursor.",
+      "source": "GitHub Search",
+      "category": "AI & Agentic Developer Tools",
+      "date_added": "2026-12-10",
+      "tags": [
+        "codex",
+        "antigravity",
+        "ai"
+      ],
+      "score": 13.5,
+      "read": false,
+      "id": "item_1796896917"
+    },
+    {
+      "title": "AdhaRafi/antigravity-mcp-starter-pack (99 stars)",
+      "url": "https://github.com/AdhaRafi/antigravity-mcp-starter-pack",
+      "summary": "Curated Antigravity MCP Servers, Plugins & Skills Starter Pack (Bahasa Indonesia) — template konfigurasi bersih + panduan fungsi tiap MCP",
+      "source": "GitHub Search",
+      "category": "AI & Agentic Developer Tools",
+      "date_added": "2026-12-10",
+      "tags": [
+        "mcp",
+        "antigravity"
+      ],
+      "score": 13.0,
+      "read": false,
+      "id": "item_1796896918"
     }
   ],
   "reports": [
+    {
+      "date": "2026-12-10",
+      "editorial_summary": "Briefing compiled on December 10, 2026. Today's selection highlights new R packages and features like heesohee/bioinfo-courses (1 stars), Mavscholangki/bike-dispatch-stats (0 stars) and explores cutting-edge AI integrations including kaomei/explainer-video (197 stars), AdhaRafi/antigravity-mcp-starter-pack (99 stars).",
+      "items": [
+        "item_1796896913",
+        "item_1796896914",
+        "item_1796896915",
+        "item_1796896916",
+        "item_1796896917",
+        "item_1796896918"
+      ]
+    },
     {
       "date": "2026-12-09",
       "editorial_summary": "Briefing compiled on December 09, 2026. Today's selection highlights new R packages and features like Updating posterior sampling code for gratia 0.12.1, Pneumonia on a chest X-ray: what a good AUC hides, and what the model actually learnt and explores cutting-edge AI integrations including sdet-kadarisuresh/genai-agent-mcp-testing-framework (1 stars), AIFansX/Antigravity-Chrome (87 stars).",

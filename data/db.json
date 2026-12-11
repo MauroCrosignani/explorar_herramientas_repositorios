@@ -16341,9 +16341,109 @@
       "score": 13.0,
       "read": false,
       "id": "item_1796896918"
+    },
+    {
+      "title": "Third Cohort of the rOpenSci Champions Program: Project Summary",
+      "url": "https://www.r-bloggers.com/2026/12/third-cohort-of-the-ropensci-champions-program-project-summary/",
+      "summary": "Read it in: Español. Our third cohort of the rOpenSci Champions Program (2025–2026) has finished.\nTo wrap up and celebrate this group’s achievements, we organized an open conversation with the comm...",
+      "source": "R-bloggers",
+      "category": "R Packages & Tools",
+      "date_added": "2026-12-11",
+      "tags": [
+        "general"
+      ],
+      "score": 1,
+      "read": false,
+      "id": "item_1796987577"
+    },
+    {
+      "title": "statsinference: fitdistrplus-style univariate distribution fitting and selection",
+      "url": "https://www.r-bloggers.com/2026/12/statsinference-fitdistrplus-style-univariate-distribution-fitting-and-selection/",
+      "summary": "A small Python package to fit and select parametric distributions for a sample.\n\n\nContinue reading: statsinference: fitdistrplus-style univariate distribution fitting and selection",
+      "source": "R-bloggers",
+      "category": "R Packages & Tools",
+      "date_added": "2026-12-11",
+      "tags": [
+        "general"
+      ],
+      "score": 1,
+      "read": false,
+      "id": "item_1796987578"
+    },
+    {
+      "title": "natemoserr/nyc-real-estate-arima-forecasting (0 stars)",
+      "url": "https://github.com/natemoserr/nyc-real-estate-arima-forecasting",
+      "summary": "Time series forecasting of 32,126 NYC residential real estate transactions from 2003–2025 using R, ARIMA, and ggplot2, featuring statistical modeling, forecast validation, and 2026 sales projection...",
+      "source": "GitHub Search",
+      "category": "Data Science & Reporting",
+      "date_added": "2026-12-11",
+      "tags": [
+        "ggplot"
+      ],
+      "score": 8.5,
+      "read": false,
+      "id": "item_1796987579"
+    },
+    {
+      "title": "A Simple Model illustrating Patient-Centric Cost-Effectiveness Analysis",
+      "url": "https://www.r-bloggers.com/2026/12/a-simple-model-illustrating-patient-centric-cost-effectiveness-analysis/",
+      "summary": "Introduction\nThe following is a typical scenario that plays out in the United States when a physician prescribes an expensive drug for a serious medical condition. The physician calls in the prescr...",
+      "source": "R-bloggers",
+      "category": "Data Science & Reporting",
+      "date_added": "2026-12-11",
+      "tags": [
+        "general"
+      ],
+      "score": 5,
+      "read": false,
+      "id": "item_1796987580"
+    },
+    {
+      "title": "mocasus/unprompted (726 stars)",
+      "url": "https://github.com/mocasus/unprompted",
+      "summary": "Art-directed web design engine & anti-slop filter for AI coding agents: 7 WCAG-checked archetypes, Tailwind v4 & shadcn exporters, 67-check evidence gate + auto-fixer, and a 6-tool MCP server.",
+      "source": "GitHub Search",
+      "category": "AI & Agentic Developer Tools",
+      "date_added": "2026-12-11",
+      "tags": [
+        "mcp",
+        "agents",
+        "ai"
+      ],
+      "score": 11.5,
+      "read": false,
+      "id": "item_1796987581"
+    },
+    {
+      "title": "bubu-brain-com/bubu-data (2 stars)",
+      "url": "https://github.com/bubu-brain-com/bubu-data",
+      "summary": "Self-hosted PHP/SQLite repository and file management for people and AI agents, with per-agent permissions, versioned workspaces and Model Context Protocol (MCP) access.",
+      "source": "GitHub Search",
+      "category": "AI & Agentic Developer Tools",
+      "date_added": "2026-12-11",
+      "tags": [
+        "mcp",
+        "agents",
+        "ai"
+      ],
+      "score": 11.5,
+      "read": false,
+      "id": "item_1796987582"
     }
   ],
   "reports": [
+    {
+      "date": "2026-12-11",
+      "editorial_summary": "Briefing compiled on December 11, 2026. Today's selection highlights new R packages and features like Third Cohort of the rOpenSci Champions Program: Project Summary, statsinference: fitdistrplus-style univariate distribution fitting and selection and explores cutting-edge AI integrations including mocasus/unprompted (726 stars), bubu-brain-com/bubu-data (2 stars).",
+      "items": [
+        "item_1796987577",
+        "item_1796987578",
+        "item_1796987579",
+        "item_1796987580",
+        "item_1796987581",
+        "item_1796987582"
+      ]
+    },
     {
       "date": "2026-12-10",
       "editorial_summary": "Briefing compiled on December 10, 2026. Today's selection highlights new R packages and features like heesohee/bioinfo-courses (1 stars), Mavscholangki/bike-dispatch-stats (0 stars) and explores cutting-edge AI integrations including kaomei/explainer-video (197 stars), AdhaRafi/antigravity-mcp-starter-pack (99 stars).",

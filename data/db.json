@@ -16429,9 +16429,106 @@
       "score": 11.5,
       "read": false,
       "id": "item_1796987582"
+    },
+    {
+      "title": "Never trust a map",
+      "url": "https://www.r-bloggers.com/2026/12/never-trust-a-map/",
+      "summary": "Some maps lie more than others. Fortunately, we have a lie detector: Tissot's indicatrices.\n\n\nContinue reading: Never trust a map",
+      "source": "R-bloggers",
+      "category": "R Packages & Tools",
+      "date_added": "2026-12-12",
+      "tags": [
+        "general"
+      ],
+      "score": 1,
+      "read": false,
+      "id": "item_1797075213"
+    },
+    {
+      "title": "A personal request for support as I finish my PhD",
+      "url": "https://www.r-bloggers.com/2026/11/a-personal-request-for-support-as-i-finish-my-phd/",
+      "summary": "A personal update and a request for short-term support from the users of my open-source work.\nContinue reading: A personal request for support as I finish my PhD",
+      "source": "R-bloggers",
+      "category": "R Packages & Tools",
+      "date_added": "2026-12-12",
+      "tags": [
+        "general"
+      ],
+      "score": 1,
+      "read": false,
+      "id": "item_1797075214"
+    },
+    {
+      "title": "Wy66wy/portfolio-capm-analysis (1 stars)",
+      "url": "https://github.com/Wy66wy/portfolio-capm-analysis",
+      "summary": "Mean-variance portfolio optimisation and CAPM tests (Wald, GRS F, LR) for four S&P 500 stocks from different sectors, with an out-of-sample backtest, residual diagnostics and rolling betas. Written...",
+      "source": "GitHub Search",
+      "category": "Data Science & Reporting",
+      "date_added": "2026-12-12",
+      "tags": [
+        "general"
+      ],
+      "score": 5,
+      "read": false,
+      "id": "item_1797075215"
+    },
+    {
+      "title": "Maps in the Style of Passonneau and Wurman",
+      "url": "https://www.r-bloggers.com/2026/12/maps-in-the-style-of-passonneau-and-wurman/",
+      "summary": "Joseph Passonneau and Richard Saul Wurman’s Urban Atlas: 20 American Cities (MIT Press, 1966) is a small classic of data visualization and urban geography. The book presents thematic maps of twenty...",
+      "source": "R-bloggers",
+      "category": "Data Science & Reporting",
+      "date_added": "2026-12-12",
+      "tags": [
+        "visualization"
+      ],
+      "score": 1.5,
+      "read": false,
+      "id": "item_1797075216"
+    },
+    {
+      "title": "kaiwang-academic/llm-rubric-grader (1 stars)",
+      "url": "https://github.com/kaiwang-academic/llm-rubric-grader",
+      "summary": "Human-in-the-loop LLM grading for report + code assignments: evidence-cited rubric tiers, deterministic scoring, calibration against TA grades.",
+      "source": "GitHub Search",
+      "category": "AI & Agentic Developer Tools",
+      "date_added": "2026-12-12",
+      "tags": [
+        "llm",
+        "ai"
+      ],
+      "score": 13.0,
+      "read": false,
+      "id": "item_1797075217"
+    },
+    {
+      "title": "yeyeio/open-suite-mcp (5 stars)",
+      "url": "https://github.com/yeyeio/open-suite-mcp",
+      "summary": "Native MCP (Model Context Protocol) server extension for Open Suite — 50 tools for proxy intercept, match & replace, history, WebSockets, scanner, repeater, collaborator, and security analysis.",
+      "source": "GitHub Search",
+      "category": "AI & Agentic Developer Tools",
+      "date_added": "2026-12-12",
+      "tags": [
+        "mcp"
+      ],
+      "score": 10.5,
+      "read": false,
+      "id": "item_1797075218"
     }
   ],
   "reports": [
+    {
+      "date": "2026-12-12",
+      "editorial_summary": "Briefing compiled on December 12, 2026. Today's selection highlights new R packages and features like Never trust a map, A personal request for support as I finish my PhD and explores cutting-edge AI integrations including kaiwang-academic/llm-rubric-grader (1 stars), yeyeio/open-suite-mcp (5 stars).",
+      "items": [
+        "item_1797075213",
+        "item_1797075214",
+        "item_1797075215",
+        "item_1797075216",
+        "item_1797075217",
+        "item_1797075218"
+      ]
+    },
     {
       "date": "2026-12-11",
       "editorial_summary": "Briefing compiled on December 11, 2026. Today's selection highlights new R packages and features like Third Cohort of the rOpenSci Champions Program: Project Summary, statsinference: fitdistrplus-style univariate distribution fitting and selection and explores cutting-edge AI integrations including mocasus/unprompted (726 stars), bubu-brain-com/bubu-data (2 stars).",

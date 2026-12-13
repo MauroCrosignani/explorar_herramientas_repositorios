@@ -16514,9 +16514,91 @@
       "score": 10.5,
       "read": false,
       "id": "item_1797075218"
+    },
+    {
+      "title": "Bipartite matching by @ellis2013nz",
+      "url": "https://www.r-bloggers.com/2026/12/bipartite-matching-by-ellis2013nz/",
+      "summary": "My partner was working on a project for her family that would involve each of 10 people being assigned a colour out of 30 possible colours. She proposed to ask each person for their four top prefer...",
+      "source": "R-bloggers",
+      "category": "R Packages & Tools",
+      "date_added": "2026-12-13",
+      "tags": [
+        "general"
+      ],
+      "score": 1,
+      "read": false,
+      "id": "item_1797153573"
+    },
+    {
+      "title": "ChariSaladh/R-flight-delays-analysis (1 stars)",
+      "url": "https://github.com/ChariSaladh/R-flight-delays-analysis",
+      "summary": "Analysis of NYC flight delays in 2013 using R, tidyverse and R Markdown",
+      "source": "GitHub Search",
+      "category": "Data Science & Reporting",
+      "date_added": "2026-12-13",
+      "tags": [
+        "tidyverse"
+      ],
+      "score": 8.5,
+      "read": false,
+      "id": "item_1797153574"
+    },
+    {
+      "title": "c14 0.2.0: tidy radiocarbon data in R",
+      "url": "https://www.r-bloggers.com/2026/12/c14-0-2-0-tidy-radiocarbon-data-in-r/",
+      "summary": "c14 v0.2.0 is now available on CRAN – its first CRAN release:\n\n\nContinue reading: c14 0.2.0: tidy radiocarbon data in R",
+      "source": "R-bloggers",
+      "category": "Data Science & Reporting",
+      "date_added": "2026-12-13",
+      "tags": [
+        "cran",
+        "ai"
+      ],
+      "score": 6.0,
+      "read": false,
+      "id": "item_1797153575"
+    },
+    {
+      "title": "manimadanpourr-hub/mcp-resilience (1 stars)",
+      "url": "https://github.com/manimadanpourr-hub/mcp-resilience",
+      "summary": "Zero-dependency resilience middleware for MCP (Model Context Protocol) tool handlers",
+      "source": "GitHub Search",
+      "category": "AI & Agentic Developer Tools",
+      "date_added": "2026-12-13",
+      "tags": [
+        "mcp"
+      ],
+      "score": 10.5,
+      "read": false,
+      "id": "item_1797153576"
+    },
+    {
+      "title": "paxneo-llc/vibechord-mcp-spec (1 stars)",
+      "url": "https://github.com/paxneo-llc/vibechord-mcp-spec",
+      "summary": "Open Model Context Protocol (MCP) tool schemas and validation utilities for VibeChord generative audio workflows.",
+      "source": "GitHub Search",
+      "category": "AI & Agentic Developer Tools",
+      "date_added": "2026-12-13",
+      "tags": [
+        "mcp"
+      ],
+      "score": 10.5,
+      "read": false,
+      "id": "item_1797153577"
     }
   ],
   "reports": [
+    {
+      "date": "2026-12-13",
+      "editorial_summary": "Briefing compiled on December 13, 2026. Today's selection highlights new R packages and features like Bipartite matching by @ellis2013nz and explores cutting-edge AI integrations including manimadanpourr-hub/mcp-resilience (1 stars), paxneo-llc/vibechord-mcp-spec (1 stars).",
+      "items": [
+        "item_1797153573",
+        "item_1797153574",
+        "item_1797153575",
+        "item_1797153576",
+        "item_1797153577"
+      ]
+    },
     {
       "date": "2026-12-12",
       "editorial_summary": "Briefing compiled on December 12, 2026. Today's selection highlights new R packages and features like Never trust a map, A personal request for support as I finish my PhD and explores cutting-edge AI integrations including kaiwang-academic/llm-rubric-grader (1 stars), yeyeio/open-suite-mcp (5 stars).",

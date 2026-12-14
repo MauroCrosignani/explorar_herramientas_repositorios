@@ -16585,9 +16585,93 @@
       "score": 10.5,
       "read": false,
       "id": "item_1797153577"
+    },
+    {
+      "title": "zzw-1998/open-sdtm-r (1 stars)",
+      "url": "https://github.com/zzw-1998/open-sdtm-r",
+      "summary": "Free pure-R CDISC SDTMIG 3.4 / SDTM 2.0 conversion, SAS Transport v5 (.xpt) export, and automated QC studio built on 100% synthetic clinical trial data with a bilingual (EN/ZH) Shiny workbench.",
+      "source": "GitHub Search",
+      "category": "R Packages & Tools",
+      "date_added": "2026-12-14",
+      "tags": [
+        "shiny"
+      ],
+      "score": 1.5,
+      "read": false,
+      "id": "item_1797241439"
+    },
+    {
+      "title": "Stephen-Austine/Spatial-Regression-Modelling-SAR-SEM-SDM-Spatial-Weights-Moran-Test-in-R (1 stars)",
+      "url": "https://github.com/Stephen-Austine/Spatial-Regression-Modelling-SAR-SEM-SDM-Spatial-Weights-Moran-Test-in-R",
+      "summary": "Spatial statistics in R (sf, spdep, spatialreg, lavaan): queen/rook/distance neighbours, Moran's I on OLS residuals, spatial lag (SAR), spatial error (SEM) and Durbin models, Lagrange multiplier te...",
+      "source": "GitHub Search",
+      "category": "Data Science & Reporting",
+      "date_added": "2026-12-14",
+      "tags": [
+        "sf",
+        "statistics"
+      ],
+      "score": 6.0,
+      "read": false,
+      "id": "item_1797241440"
+    },
+    {
+      "title": "ozgurselin/flu-forecasting (1 stars)",
+      "url": "https://github.com/ozgurselin/flu-forecasting",
+      "summary": "Predicting the flu season using CDC ILINet data",
+      "source": "GitHub Search",
+      "category": "Data Science & Reporting",
+      "date_added": "2026-12-14",
+      "tags": [
+        "general"
+      ],
+      "score": 5,
+      "read": false,
+      "id": "item_1797241441"
+    },
+    {
+      "title": "EloNeva-projets/mcp_hfsql (2 stars)",
+      "url": "https://github.com/EloNeva-projets/mcp_hfsql",
+      "summary": "MCP (Model Context Protocol) server written in WLangage / WinDev 2025: read-only access to an HFSQL Client/Server database for AI agents, without ODBC.",
+      "source": "GitHub Search",
+      "category": "AI & Agentic Developer Tools",
+      "date_added": "2026-12-14",
+      "tags": [
+        "mcp",
+        "agents",
+        "ai"
+      ],
+      "score": 11.5,
+      "read": false,
+      "id": "item_1797241442"
+    },
+    {
+      "title": "nymajbrwty138-coder/mcp-skill-forge (1 stars)",
+      "url": "https://github.com/nymajbrwty138-coder/mcp-skill-forge",
+      "summary": "Forge production-ready MCP (Model Context Protocol) skills and tools. Turn any API or documentation into usable agent skills.",
+      "source": "GitHub Search",
+      "category": "AI & Agentic Developer Tools",
+      "date_added": "2026-12-14",
+      "tags": [
+        "mcp"
+      ],
+      "score": 10.5,
+      "read": false,
+      "id": "item_1797241443"
     }
   ],
   "reports": [
+    {
+      "date": "2026-12-14",
+      "editorial_summary": "Briefing compiled on December 14, 2026. Today's selection highlights new R packages and features like zzw-1998/open-sdtm-r (1 stars) and explores cutting-edge AI integrations including EloNeva-projets/mcp_hfsql (2 stars), nymajbrwty138-coder/mcp-skill-forge (1 stars).",
+      "items": [
+        "item_1797241439",
+        "item_1797241440",
+        "item_1797241441",
+        "item_1797241442",
+        "item_1797241443"
+      ]
+    },
     {
       "date": "2026-12-13",
       "editorial_summary": "Briefing compiled on December 13, 2026. Today's selection highlights new R packages and features like Bipartite matching by @ellis2013nz and explores cutting-edge AI integrations including manimadanpourr-hub/mcp-resilience (1 stars), paxneo-llc/vibechord-mcp-spec (1 stars).",

@@ -16658,9 +16658,110 @@
       "score": 10.5,
       "read": false,
       "id": "item_1797241443"
+    },
+    {
+      "title": "Creating a Christmas advent calendar in Shiny",
+      "url": "https://www.r-bloggers.com/2026/12/creating-a-christmas-advent-calendar-in-shiny/",
+      "summary": "Getting an AI demo working takes an afternoon. Getting it to work for\nhundreds of people, every day, without a surprise bill takes a lot\nlonger, and most of what you need to know only shows up once...",
+      "source": "R-bloggers",
+      "category": "R Packages & Tools",
+      "date_added": "2026-12-15",
+      "tags": [
+        "shiny",
+        "ai"
+      ],
+      "score": 4.0,
+      "read": false,
+      "id": "item_1797349738"
+    },
+    {
+      "title": "R Weekly 2026-W51 Year in review, Unix File Modes, Conjuring Data",
+      "url": "https://rweekly.org/2026-W51.html",
+      "summary": "Hello and welcome to this new issue!\n   \n  How to have (my) content shared by R Weekly?\n\n\nThis week’s release was curated by Eric Nantz, with help from the R Weekly team members and contributors.\n\n...",
+      "source": "R Weekly",
+      "category": "R Packages & Tools",
+      "date_added": "2026-12-15",
+      "tags": [
+        "general"
+      ],
+      "score": 1,
+      "read": false,
+      "id": "item_1797349739"
+    },
+    {
+      "title": "Paper: ‘Statistics 101, 201, and 202: Three Shiny Apps for Teaching Probability Distributions, Inferential Statistics, and Simple Linear Regression’",
+      "url": "https://www.r-bloggers.com/2026/12/paper-statistics-101-201-and-202-three-shiny-apps-for-teaching-probability-distributions-inferential-statistics-and-simple-linear-regression/",
+      "summary": "The three apps\nWhy these apps?\nFree to use, adapt and share\nAcknowledgments\nReferences\nI am happy to announce that my paper “Statistics 101, 201, and 202: Three Shiny Apps for Teaching Probability ...",
+      "source": "R-bloggers",
+      "category": "Data Science & Reporting",
+      "date_added": "2026-12-15",
+      "tags": [
+        "shiny",
+        "statistics"
+      ],
+      "score": 11.0,
+      "read": false,
+      "id": "item_1797349740"
+    },
+    {
+      "title": "AntoineSoetewey/statistics-101-201-202 (1 stars)",
+      "url": "https://github.com/AntoineSoetewey/statistics-101-201-202",
+      "summary": "Statistics 101, 201, and 202: three Shiny apps for teaching probability distributions, inferential statistics, and simple linear regression (JOSE paper and apps as submodules)",
+      "source": "GitHub Search",
+      "category": "Data Science & Reporting",
+      "date_added": "2026-12-15",
+      "tags": [
+        "shiny",
+        "statistics"
+      ],
+      "score": 8.0,
+      "read": false,
+      "id": "item_1797349741"
+    },
+    {
+      "title": "alidaghighi/Audio-Studio-Multi-Agent-MCP (2 stars)",
+      "url": "https://github.com/alidaghighi/Audio-Studio-Multi-Agent-MCP",
+      "summary": "A cross-platform, local-first, multi-agent Model Context Protocol (MCP) server that lets AI agents open, inspect, edit, mix, master, export, and QA-validate audio inside an unmodified local install...",
+      "source": "GitHub Search",
+      "category": "AI & Agentic Developer Tools",
+      "date_added": "2026-12-15",
+      "tags": [
+        "mcp",
+        "agents",
+        "ai"
+      ],
+      "score": 11.5,
+      "read": false,
+      "id": "item_1797349742"
+    },
+    {
+      "title": "imajoy/wrapline-maya-mcp (1 stars)",
+      "url": "https://github.com/imajoy/wrapline-maya-mcp",
+      "summary": "Maya MCP for Claude: unofficial Model Context Protocol (MCP) server for Autodesk Maya 2022+. Windows and macOS. Free, runs locally.",
+      "source": "GitHub Search",
+      "category": "AI & Agentic Developer Tools",
+      "date_added": "2026-12-15",
+      "tags": [
+        "mcp"
+      ],
+      "score": 10.5,
+      "read": false,
+      "id": "item_1797349743"
     }
   ],
   "reports": [
+    {
+      "date": "2026-12-15",
+      "editorial_summary": "Briefing compiled on December 15, 2026. Today's selection highlights new R packages and features like Creating a Christmas advent calendar in Shiny, R Weekly 2026-W51 Year in review, Unix File Modes, Conjuring Data and explores cutting-edge AI integrations including alidaghighi/Audio-Studio-Multi-Agent-MCP (2 stars), imajoy/wrapline-maya-mcp (1 stars).",
+      "items": [
+        "item_1797349738",
+        "item_1797349739",
+        "item_1797349740",
+        "item_1797349741",
+        "item_1797349742",
+        "item_1797349743"
+      ]
+    },
     {
       "date": "2026-12-14",
       "editorial_summary": "Briefing compiled on December 14, 2026. Today's selection highlights new R packages and features like zzw-1998/open-sdtm-r (1 stars) and explores cutting-edge AI integrations including EloNeva-projets/mcp_hfsql (2 stars), nymajbrwty138-coder/mcp-skill-forge (1 stars).",

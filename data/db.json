@@ -16834,9 +16834,108 @@
       "score": 13.5,
       "read": false,
       "id": "item_1797413938"
+    },
+    {
+      "title": "bioconductor-source/TweedSpot (0 stars)",
+      "url": "https://github.com/bioconductor-source/TweedSpot",
+      "summary": "No description provided.",
+      "source": "GitHub Search",
+      "category": "R Packages & Tools",
+      "date_added": "2026-12-17",
+      "tags": [
+        "general"
+      ],
+      "score": 5,
+      "read": false,
+      "id": "item_1797472634"
+    },
+    {
+      "title": "Making the Most of Your Outreachy Contribution Phase: Lessons from BugSigDB Interns",
+      "url": "https://www.r-bloggers.com/2026/12/making-the-most-of-your-outreachy-contribution-phase-lessons-from-bugsigdb-interns/",
+      "summary": "Introduction\nThe complexity and diversity of microbiome research make it difficult to consolidate and evaluate existing knowledge. BugSigDB is an open-source, open-science platform built on MediaWi...",
+      "source": "R-bloggers",
+      "category": "R Packages & Tools",
+      "date_added": "2026-12-17",
+      "tags": [
+        "general"
+      ],
+      "score": 1,
+      "read": false,
+      "id": "item_1797472635"
+    },
+    {
+      "title": "Football Passing Network Analysis with R",
+      "url": "https://www.r-bloggers.com/2026/12/football-passing-network-analysis-with-r/",
+      "summary": "FOOTBALL ANALYTICS · NETWORK SCIENCE · R PROGRAMMING Football Passing Network Analysis with R Discover how to analyze football tactics, player connectivity and team organization using graph theory,...",
+      "source": "R-bloggers",
+      "category": "Data Science & Reporting",
+      "date_added": "2026-12-17",
+      "tags": [
+        "analytics"
+      ],
+      "score": 8.5,
+      "read": false,
+      "id": "item_1797472636"
+    },
+    {
+      "title": "liamvanderbijl/tiktok-data-analysis-rstudio (1 stars)",
+      "url": "https://github.com/liamvanderbijl/tiktok-data-analysis-rstudio",
+      "summary": "This repository contains a comparative analysis of two TikTok musicians: an emerging artist with a modest following and an established artist with a large audience. The objective of this study is t...",
+      "source": "GitHub Search",
+      "category": "Data Science & Reporting",
+      "date_added": "2026-12-17",
+      "tags": [
+        "ai"
+      ],
+      "score": 6.5,
+      "read": false,
+      "id": "item_1797472637"
+    },
+    {
+      "title": "jehankumar/MCP-Task-Manager-Agent (5 stars)",
+      "url": "https://github.com/jehankumar/MCP-Task-Manager-Agent",
+      "summary": "An AI-powered task management agent using Model Context Protocol (MCP), Groq LLM, Flask, and SQLite, featuring dynamic tool discovery, natural language task management, and human-in-the-loop approv...",
+      "source": "GitHub Search",
+      "category": "AI & Agentic Developer Tools",
+      "date_added": "2026-12-17",
+      "tags": [
+        "mcp",
+        "llm",
+        "ai"
+      ],
+      "score": 13.5,
+      "read": false,
+      "id": "item_1797472638"
+    },
+    {
+      "title": "Bavrik-ir/bavrik-mcp (1 stars)",
+      "url": "https://github.com/Bavrik-ir/bavrik-mcp",
+      "summary": "Official Model Context Protocol (MCP) bridge for deploying to Bavrik Cloud from Claude, Cursor, Windsurf, and Antigravity",
+      "source": "GitHub Search",
+      "category": "AI & Agentic Developer Tools",
+      "date_added": "2026-12-17",
+      "tags": [
+        "mcp",
+        "antigravity"
+      ],
+      "score": 12.0,
+      "read": false,
+      "id": "item_1797472639"
     }
   ],
   "reports": [
+    {
+      "date": "2026-12-17",
+      "editorial_summary": "Briefing compiled on December 17, 2026. Today's selection highlights new R packages and features like bioconductor-source/TweedSpot (0 stars), Making the Most of Your Outreachy Contribution Phase: Lessons from BugSigDB Interns and explores cutting-edge AI integrations including jehankumar/MCP-Task-Manager-Agent (5 stars), Bavrik-ir/bavrik-mcp (1 stars).",
+      "items": [
+        "item_1797472634",
+        "item_1797472635",
+        "item_1797472636",
+        "item_1797472637",
+        "item_1797472638",
+        "item_1797472639"
+      ]
+    },
     {
       "date": "2026-12-16",
       "editorial_summary": "Briefing compiled on December 16, 2026. Today's selection highlights new R packages and features like Florida time zones; Florida, of course, is special, Advent of 2026, Day 15 – T-SQL Math – Numerical Integration and explores cutting-edge AI integrations including IleeshaUdari/MCP-Course-Advisor (1 stars), daugf2527/maiyulao-cad (128 stars).",

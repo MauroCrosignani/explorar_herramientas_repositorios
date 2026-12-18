@@ -16921,9 +16921,109 @@
       "score": 12.0,
       "read": false,
       "id": "item_1797472639"
+    },
+    {
+      "title": "shalom-lab/dsh-rcoder-ggplot (2 stars)",
+      "url": "https://github.com/shalom-lab/dsh-rcoder-ggplot",
+      "summary": "Rcoder 作图：DeepSeek Harness（DSH）的 AI R语言绘图插件，用 ggplot2 复刻科研图表。 AI-powered R plotting for DeepSeek Harness. Recreate research figures with ggplot2.",
+      "source": "GitHub Search",
+      "category": "R Packages & Tools",
+      "date_added": "2026-12-18",
+      "tags": [
+        "ggplot",
+        "ai"
+      ],
+      "score": 8.0,
+      "read": false,
+      "id": "item_1797555785"
+    },
+    {
+      "title": "rOpenSci News Digest, December 2026",
+      "url": "https://www.r-bloggers.com/2026/12/ropensci-news-digest-december-2026/",
+      "summary": "Dear rOpenSci friends, it’s time for our monthly news roundup! You can read this post on our blog. Now let’s dive into the activity at and around rOpenSci!\nrOpenSci HQ\nWelcome Mauro!\nWelcome aboard...",
+      "source": "R-bloggers",
+      "category": "R Packages & Tools",
+      "date_added": "2026-12-18",
+      "tags": [
+        "general"
+      ],
+      "score": 1,
+      "read": false,
+      "id": "item_1797555786"
+    },
+    {
+      "title": "renguangxi202-glitch/bcg-meta-analysis (1 stars)",
+      "url": "https://github.com/renguangxi202-glitch/bcg-meta-analysis",
+      "summary": "Random-effects meta-analysis of 13 BCG vaccine trials in R: REML + Knapp-Hartung, prediction intervals, meta-regression on latitude, subgroup analysis and small-study tests.",
+      "source": "GitHub Search",
+      "category": "Data Science & Reporting",
+      "date_added": "2026-12-18",
+      "tags": [
+        "general"
+      ],
+      "score": 9,
+      "read": false,
+      "id": "item_1797555787"
+    },
+    {
+      "title": "Football Player Similarity in R: PCA and Clustering",
+      "url": "https://www.r-bloggers.com/2026/12/football-player-similarity-in-r-pca-and-clustering/",
+      "summary": "FOOTBALL ANALYTICS · MACHINE LEARNING · PLAYER SCOUTING Football Player Similarity Using PCA and Clustering in R Build a data-driven football scouting system using principal component analysis, K-m...",
+      "source": "R-bloggers",
+      "category": "Data Science & Reporting",
+      "date_added": "2026-12-18",
+      "tags": [
+        "machine learning",
+        "analytics"
+      ],
+      "score": 5.0,
+      "read": false,
+      "id": "item_1797555788"
+    },
+    {
+      "title": "gravityonee/mailpit-mcp (2 stars)",
+      "url": "https://github.com/gravityonee/mailpit-mcp",
+      "summary": "Go MCP (Model Context Protocol) server for Mailpit: 26 tools for SMTP email testing, search, attachments, HTML/link/spam checks, tags, and Chaos fault injection over stdio or secret-key-protected S...",
+      "source": "GitHub Search",
+      "category": "AI & Agentic Developer Tools",
+      "date_added": "2026-12-18",
+      "tags": [
+        "mcp",
+        "ai"
+      ],
+      "score": 17.0,
+      "read": false,
+      "id": "item_1797555789"
+    },
+    {
+      "title": "saimw163-maker/web-mcp (1 stars)",
+      "url": "https://github.com/saimw163-maker/web-mcp",
+      "summary": "MCP server (Kotlin/JVM) exposing tools for anekdot.ru over the Model Context Protocol",
+      "source": "GitHub Search",
+      "category": "AI & Agentic Developer Tools",
+      "date_added": "2026-12-18",
+      "tags": [
+        "mcp",
+        "ai"
+      ],
+      "score": 15.0,
+      "read": false,
+      "id": "item_1797555790"
     }
   ],
   "reports": [
+    {
+      "date": "2026-12-18",
+      "editorial_summary": "Briefing compiled on December 18, 2026. Today's selection highlights new R packages and features like shalom-lab/dsh-rcoder-ggplot (2 stars), rOpenSci News Digest, December 2026 and explores cutting-edge AI integrations including gravityonee/mailpit-mcp (2 stars), saimw163-maker/web-mcp (1 stars).",
+      "items": [
+        "item_1797555785",
+        "item_1797555786",
+        "item_1797555787",
+        "item_1797555788",
+        "item_1797555789",
+        "item_1797555790"
+      ]
+    },
     {
       "date": "2026-12-17",
       "editorial_summary": "Briefing compiled on December 17, 2026. Today's selection highlights new R packages and features like bioconductor-source/TweedSpot (0 stars), Making the Most of Your Outreachy Contribution Phase: Lessons from BugSigDB Interns and explores cutting-edge AI integrations including jehankumar/MCP-Task-Manager-Agent (5 stars), Bavrik-ir/bavrik-mcp (1 stars).",

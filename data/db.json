@@ -17009,9 +17009,92 @@
       "score": 15.0,
       "read": false,
       "id": "item_1797555790"
+    },
+    {
+      "title": "n-c-taylor/cobalt-for-positron (1 stars)",
+      "url": "https://github.com/n-c-taylor/cobalt-for-positron",
+      "summary": "Bring RStudio's classic Cobalt theme to Positron and VS Code. Includes Classic and Enhanced variants with R, Python, R Markdown and Quarto support.",
+      "source": "GitHub Search",
+      "category": "R Packages & Tools",
+      "date_added": "2026-12-19",
+      "tags": [
+        "quarto"
+      ],
+      "score": 1.5,
+      "read": false,
+      "id": "item_1797641793"
+    },
+    {
+      "title": "mrymyosef/Paediatric-Vascular-Trauma-Gaza-Analysis (1 stars)",
+      "url": "https://github.com/mrymyosef/Paediatric-Vascular-Trauma-Gaza-Analysis",
+      "summary": "R analysis code for a retrospective clinical study of paediatric vascular injuries in Gaza: cleaning, logistic regression, automated reporting (no patient data)",
+      "source": "GitHub Search",
+      "category": "Data Science & Reporting",
+      "date_added": "2026-12-19",
+      "tags": [
+        "general"
+      ],
+      "score": 11,
+      "read": false,
+      "id": "item_1797641794"
+    },
+    {
+      "title": "danielfer123/jacaranda-allelopathy-r-analysis (1 stars)",
+      "url": "https://github.com/danielfer123/jacaranda-allelopathy-r-analysis",
+      "summary": "Experimental plant physiology study investigating the allelopathic effects of Jacaranda mimosifolia on amaranth seedlings using R, ImageJ, statistical modelling and data visualisation.",
+      "source": "GitHub Search",
+      "category": "Data Science & Reporting",
+      "date_added": "2026-12-19",
+      "tags": [
+        "general"
+      ],
+      "score": 5,
+      "read": false,
+      "id": "item_1797641795"
+    },
+    {
+      "title": "doorlessai/explainer-video (3624 stars)",
+      "url": "https://github.com/doorlessai/explainer-video",
+      "summary": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex,...",
+      "source": "GitHub Search",
+      "category": "AI & Agentic Developer Tools",
+      "date_added": "2026-12-19",
+      "tags": [
+        "codex",
+        "ai"
+      ],
+      "score": 10.0,
+      "read": false,
+      "id": "item_1797641796"
+    },
+    {
+      "title": "clipy-recorder/codex-screen-recorder (472 stars)",
+      "url": "https://github.com/clipy-recorder/codex-screen-recorder",
+      "summary": "Screen recorder for OpenAI Codex: show Codex your screen and talk it through, or let it watch any video. One-command setup. Open source, powered by Clipy.",
+      "source": "GitHub Search",
+      "category": "AI & Agentic Developer Tools",
+      "date_added": "2026-12-19",
+      "tags": [
+        "codex",
+        "ai"
+      ],
+      "score": 10.0,
+      "read": false,
+      "id": "item_1797641797"
     }
   ],
   "reports": [
+    {
+      "date": "2026-12-19",
+      "editorial_summary": "Briefing compiled on December 19, 2026. Today's selection highlights new R packages and features like n-c-taylor/cobalt-for-positron (1 stars) and explores cutting-edge AI integrations including doorlessai/explainer-video (3624 stars), clipy-recorder/codex-screen-recorder (472 stars).",
+      "items": [
+        "item_1797641793",
+        "item_1797641794",
+        "item_1797641795",
+        "item_1797641796",
+        "item_1797641797"
+      ]
+    },
     {
       "date": "2026-12-18",
       "editorial_summary": "Briefing compiled on December 18, 2026. Today's selection highlights new R packages and features like shalom-lab/dsh-rcoder-ggplot (2 stars), rOpenSci News Digest, December 2026 and explores cutting-edge AI integrations including gravityonee/mailpit-mcp (2 stars), saimw163-maker/web-mcp (1 stars).",
